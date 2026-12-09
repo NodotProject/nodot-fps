@@ -4,7 +4,7 @@
 
 **A first person shooter made using [Nodot](https://github.com/NodotProject/nodot), a node composition library for Godot 4**
 
-[![](https://dcbadge.vercel.app/api/server/Rx9CZX4sjG)](https://discord.gg/Rx9CZX4sjG)
+[![Discord](https://img.shields.io/discord/1089846386566111322?label=Discord&style=for-the-badge&color=5865F2)](https://discord.gg/3bRsXswsfv)
 [![](https://img.shields.io/mastodon/follow/110106863700290562?domain=https%3A%2F%2Fmastodon.gamedev.place&label=MASTODON&style=for-the-badge)](https://mastodon.gamedev.place/@krazyjakee)
 [![](https://img.shields.io/youtube/channel/subscribers/UColWkNMgHseKyU7D1QGeoyQ?label=YOUTUBE&style=for-the-badge)](https://www.youtube.com/@GodotNodot)
 
